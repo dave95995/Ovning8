@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produkter</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <!-- end Bootstrap CSS -->
+</head>
+
+<!-- 
+
+    navbar:
+    https://getbootstrap.com/docs/5.3/components/navbar/#nav
+    https://www.w3schools.com/bootstrap5/bootstrap_navbar.php
+
+ 
+    https://www.w3schools.com/bootstrap5/tryit.asp?filename=trybs_navbar_collapse
+
+    cards:
+    https://getbootstrap.com/docs/5.3/components/card/#example
+    
+
+    grid:
+    https://www.w3schools.com/bootstrap5/bootstrap_grid_system.php
+    https://getbootstrap.com/docs/5.3/layout/grid/
+    
+
+    column:
+    https://getbootstrap.com/docs/5.3/layout/columns/
+    https://www.w3schools.com/bootstrap5/bootstrap_grid_stacked_to_hor.php 
+
+
+    other:
+    https://getbootstrap.com/docs/5.3/examples/grid/#containers
+    https://getbootstrap.com/docs/5.3/utilities/flex/
+
+
+    kontact:
+    https://www.w3schools.com/bootstrap5/bootstrap_tables.php
+
+ -->
+
+
+
+<body class="bg-white text-dark">
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-sm navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand">Kaffemaskiner AB</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#collapsibleNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="collapsibleNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="index.html">Hem</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="products.html">Produkter</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link fs-5" href="about.html">Om oss</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <!-- End Navigation Bar -->
+
+
+    <div class="container-fluid bg-light text-center p-5 mb-4">
+        <h1 class="fw-bold">Kaffemaskiner och kaffeevent</h1>
+        <p class="lead">Kvalitet och funktion i fokus.</p>
+    </div>
+
+
+
+
+
+    <div class="container">
+        <h2 class="my-4 text-center fw-bold">Våra produkter</h2>
+        <div class="row g-4 mb-4">
+            <div class="col-12 col-lg-6">
+                <div class="card h-100">
+                    <img src="images/machine1.jpeg" class="card-img-top" alt="EP2224/10 - Espressomaskin">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Philips</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">EP2224/10 - Espressomaskin</h6>
+                        <p class="card-text text-muted fst-italic">Perfekt kaffe varje gång - enkelt, snabbt och med
+                            full arom.</p>
+                        <p class="card-text ">Den klassiska mjölkskummaren skapar ett silkeslent mjölkskum och är lätt
+                            att
+                            rengöra.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">5 490 kr</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="card h-100">
+                    <img src="images/machine2.jpeg" class="card-img-top" alt="Rivelia EXAM44 - Espressomaskin">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Delonghi</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">Rivelia EXAM44 - Espressomaskin</h6>
+                        <p class="card-text text-muted fst-italic">Rivelia – Perfetto i varje kopp, skräddarsytt
+                            efter
+                            dina bönor.</p>
+                        <p class="card-text ">Fördjupa dig i en värld av oändliga bönsorter och växla enkelt mellan
+                            Arabica-favoriten, en djärv Robusta eller koffeinfritt – så att alla i hemmet får sin
+                            perfekta kopp.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">6 990 kr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 mb-4">
+            <div class="col-12 col-lg-6">
+                <div class="card h-100">
+                    <img src="images/machine3.jpg" class="card-img-top "
+                        alt="Magnifica Evo Next ECAM310 - Espressomaskin">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Delonghi</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">Magnifica Evo Next ECAM310 - Espressomaskin</h6>
+                        <p class="card-text text-muted fst-italic">De'Longhi Magnifica Evo Next ECAM310 - Den
+                            perfekta
+                            kaffelösningen för hemmet.</p>
+                        <p class="card-text ">Upplev en förstklassig kaffeupplevelse varje dag med denna
+                            helautomatiska
+                            espressomaskin, designad för att leverera perfekt kaffe med minimal ansträngning.
+                            Idealisk
+                            för kaffeälskare som vill njuta av baristakaffe hemma.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">9 290 kr</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-6">
+                <div class="card h-100">
+                    <img src="images/machine4.png" class="card-img-top" alt="Melitta Coffee machine">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Melitta</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">EPOS Black/Gold - Kaffebryggare</h6>
+                        <p class="card-text text-muted fst-italic">Melitta® EPOS® gör varje sekund till en läcker
+                            kaffeupplevelse.</p>
+                        <p class="card-text ">Det första elektriska Pour Over-systemet med integrerad kvarn ger
+                            utmärkt
+                            kaffe - som om du bryggt det manuellt. Med bara ett knapptryck. Den innovativa designen
+                            gör
+                            EPOS® till en riktig blickfångare.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">2 490 kr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <h2 class="my-4 text-center fw-bold">Våra event</h2>
+        <div class="row g-4 mb-4">
+            <div class="col-12">
+                <div class="card h-100">
+                    <img src="images/company.jpeg" class="card-img-top " alt="Company event">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Företagsevent</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">Minst 10 personer</h6>
+                        <p class="card-text text-muted fst-italic">Skräddarsydda kaffelösningar till arbetsplatser:
+                            konferenser, event och daglig personalfika. Vi garanterar kvalitet, enkelhet och
+                            professionell
+                            service.</p>
+                        <p class="card-text ">Ut scelerisque mauris orci, in porttitor quam tincidunt quis. Duis
+                            suscipit
+                            accumsan est non eleifend. Sed venenatis vehicula lacinia. Etiam porttitor neque a neque
+                            aliquet, nec finibus nibh ultrices. Suspendisse eget purus est. Aliquam lobortis iaculis
+                            velit a
+                            maximus.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">9 290 kr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row g-4 mb-4">
+            <div class="col-12">
+                <div class="card h-100">
+                    <img src="images/private.jpeg" class="card-img-top" alt="Privat event">
+                    <!-- d-flex flex-column: use flexlayout and store vertically -->
+                    <div class="card-body d-flex flex-column">
+                        <h5 class="card-title">Privatevent</h5>
+                        <!-- mb-2 adds margin to the bottom, text-muted makes the text color lighter    -->
+                        <h6 class="card-subtitle mb-2 text-muted">Minst 5 personer</h6>
+                        <p class="card-text text-muted fst-italic">Ett perfekt inslag till födelsedagar,
+                            middagsbjudningar
+                            och familjefiranden.</p>
+                        <p class="card-text">Sed quis tristique justo, nec varius orci. In tristique nulla nisl, eu
+                            sollicitudin sapien ultricies tristique. Aliquam rutrum venenatis elit, quis convallis
+                            lorem
+                            molestie a. In tempor sit amet sem vel euismod. Maecenas interdum quam sed enim
+                            vulputate
+                            feugiat.</p>
+                        <!-- mt-auto pushes the element to the bottom and text-end aligns text to the right -->
+                        <p class="mt-auto text-end">2 490 kr</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-light py-3 mt-5">
+        <div class="container text-center">
+            <small>
+                &copy; 2025 Kaffemaskiner AB — Webmaster:
+                <a href="mailto:webmaster@example.com" class="text-light text-decoration-none">
+                    webmaster@example.com
+                </a>
+            </small>
+        </div>
+    </footer>
+    <!-- End Footer -->
+
+
+    <!-- Bootstrap JS r -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <!-- end Bootstrap JS  -->
+
+</body>
+
+</html>
